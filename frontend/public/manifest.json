@@ -1,0 +1,19 @@
+{
+  "name": "FoodTrail AI",
+  "short_name": "FoodTrail",
+  "description": "Discover authentic regional food culture, hidden food gems, and plan your culinary journey with AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0F",
+  "theme_color": "#FF6B35",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "travel", "lifestyle"]
+}
